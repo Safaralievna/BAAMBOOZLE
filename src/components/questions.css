@@ -1,0 +1,94 @@
+.questionContainer{
+    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 20px;
+    position: relative;
+}
+
+.questionCard{
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    border-radius: 12px;
+    padding: 40px;
+    transition: .2s;
+    cursor: pointer;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.questionCard:hover{
+    background: linear-gradient(135deg, #f6d365, #fda085);
+    color: black;
+    transform: rotate(2deg) scale(1.05);
+}
+
+.questionModal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modalContent{
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 70%;
+    text-align: center;
+}
+
+.closeBtn{
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.showAnswerBtn{
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: orange;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.answer{
+    margin-top: 20px;
+    color: green;
+}
+
+.buttons{
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.correct{
+    background: green;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.wrong{
+    background: red;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}

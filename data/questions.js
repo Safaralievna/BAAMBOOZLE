@@ -1,0 +1,18 @@
+export const defaultQuestions = [
+    { id: 1,  text: "What is the capital of France?",           answer: "Paris",            points: 1 },
+    { id: 2,  text: "How many planets in our solar system?",    answer: "8",                points: 2 },
+    { id: 3,  text: "What is 12 × 12?",                        answer: "144",              points: 1 },
+    { id: 4,  text: "Who wrote Romeo and Juliet?",              answer: "Shakespeare",      points: 3 },
+    { id: 5,  text: "What is the largest ocean?",               answer: "Pacific Ocean",    points: 2 },
+    { id: 6,  text: "What year did WW2 end?",                   answer: "1945",             points: 3 },
+    { id: 7,  text: "What is H2O?",                             answer: "Water",            points: 1 },
+    { id: 8,  text: "How many sides does a hexagon have?",      answer: "6",                points: 2 },
+    { id: 9,  text: "Speed of light in km/s?",                  answer: "300,000",          points: 4 },
+    { id: 10, text: "Who painted the Mona Lisa?",               answer: "Leonardo da Vinci",points: 3 },
+    { id: 11, text: "Chemical symbol for Gold?",                answer: "Au",               points: 2 },
+    { id: 12, text: "How many bones in human body?",            answer: "206",              points: 4 },
+    { id: 13, text: "What is the tallest mountain?",            answer: "Mount Everest",    points: 1 },
+    { id: 14, text: "How many continents are there?",           answer: "7",                points: 1 },
+    { id: 15, text: "What language does Brazil speak?",         answer: "Portuguese",       points: 2 },
+    { id: 16, text: "What is the square root of 144?",          answer: "12",               points: 2 },
+]

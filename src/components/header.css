@@ -1,0 +1,16 @@
+.headerContainer{
+    gap: 10px;
+}
+.score{
+    width: 75px;
+    text-align: center;
+    justify-content: center;
+}
+
+.header{
+    background-color: orange;
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
